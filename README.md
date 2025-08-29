@@ -24,7 +24,7 @@ A modern, responsive AI chatbot built with React and Vite, powered by Google's G
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/nht-dilshan/ai-chatbot-gemini.git
    cd online-chatbot
    ```
 
